@@ -1,0 +1,514 @@
+﻿[Script Info]
+Title: [Seigyoku] Mahou no Shimai LuluttoLilly - 22
+ScriptType: v4.00+
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+YCbCr Matrix: TV.709
+PlayResX: 1920
+PlayResY: 1080
+Original Translation: Seigyoku
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Avenir LT Std 65 Medium,65,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,3,0,2,100,100,50,1
+Style: Signs,Avenir LT Std 65 Medium,80,&H00FFFFFF,&H000000FF,&H00000000,&H97000000,0,0,0,0,100,100,0,0,1,0,0,5,100,100,70,1
+Style: Alt,Avenir LT Std 65 Medium,65,&H00FFFFFF,&H000000FF,&H0084231D,&H00000000,-1,0,0,0,100,100,0,0,1,3,0,2,100,100,50,1
+Style: OP,Immortal,75,&H00FFFFFF,&H000000FF,&H00E52FD3,&H00000000,0,0,0,0,90,100,0,0,1,0,0,2,100,100,50,1
+Style: ED,Nunito,75,&H00FFFFFF,&H000000FF,&H00F18811,&H00000000,0,0,0,0,100,100,0,0,1,0,0,2,100,100,50,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Comment: 50,0:00:17.00,0:00:17.04,Default,chptr,0,0,0,,Cold Open
+Comment: 50,0:00:54.03,0:00:54.08,Default,chptr,0,0,0,opsync,OP
+Comment: 50,0:02:25.00,0:02:25.04,Default,chptr,0,0,0,,Part A
+Comment: 50,0:09:32.05,0:09:32.09,Default,chptr,0,0,0,,Part B
+Comment: 50,0:22:23.03,0:22:23.07,Default,chptr,0,0,0,edsync,ED
+Comment: 50,0:23:53.04,0:23:53.08,Default,chptr,0,0,0,,Preview
+Dialogue: 50,0:00:18.46,0:00:20.00,Default,Creature 1,0,0,0,,Finally...
+Dialogue: 50,0:00:20.00,0:00:22.38,Default,Creature 1,0,0,0,,It's finally time!
+Dialogue: 50,0:00:26.30,0:00:28.63,Default,Creature 1,0,0,0,,It's finished!
+Dialogue: 50,0:00:28.63,0:00:30.01,Default,Creature 2,0,0,0,,Hooray!
+Dialogue: 50,0:00:30.01,0:00:32.47,Default,Creature 3,0,0,0,,I made it just in time!
+Dialogue: 50,0:00:31.51,0:00:34.14,Default,Creature 4,0,0,0,,{\an8}Wow, what a sight!
+Dialogue: 50,0:00:34.39,0:00:35.47,Default,Mucchi,0,0,0,,Indeed.
+Dialogue: 50,0:00:35.85,0:00:38.85,Default,Mucchi,0,0,0,,Yes. It's perfect in every way.
+Dialogue: 50,0:00:39.39,0:00:41.48,Default,Mucchi,0,0,0,,What a marvelous stage.
+Dialogue: 50,0:00:42.36,0:00:46.23,Default,Mucchi,0,0,0,,It's time for the Festival of Magic at last.
+Dialogue: 50,0:02:32.42,0:02:34.26,Default,Hisashi,0,0,0,,Yo, Lulu!
+Dialogue: 50,0:02:35.01,0:02:36.30,Default,Hisashi,0,0,0,,She's not here...
+Dialogue: 50,0:02:36.30,0:02:38.35,Default,Hisashi,0,0,0,,Where on earth is Lulu-chan?
+Dialogue: 50,0:02:38.35,0:02:39.76,Default,Hisashi,0,0,0,,Oh! Over there?
+Dialogue: 50,0:02:39.76,0:02:40.77,Default,Shota,0,0,0,,Kadoya...?
+Dialogue: 50,0:02:40.77,0:02:41.77,Default,Hisashi,0,0,0,,Lulu-chan?!
+Dialogue: 50,0:02:42.14,0:02:43.06,Default,Hisashi,0,0,0,,Not here.
+Dialogue: 50,0:02:43.06,0:02:45.27,Default,Shota,0,0,0,,Why would she be in there?
+Dialogue: 50,0:02:45.27,0:02:49.07,Default,Hisashi,0,0,0,,You never know! Go search for her over there!
+Dialogue: 50,0:02:49.07,0:02:51.32,Default,Shota,0,0,0,,Sure, later.
+Dialogue: 50,0:02:51.32,0:02:54.86,Default,Hisashi,0,0,0,,Lulu-chan! Where are you?!
+Dialogue: 50,0:02:54.86,0:02:56.99,Default,Shota,0,0,0,,I'm going to the cafeteria.
+Dialogue: 50,0:03:09.04,0:03:09.92,Default,Shota,0,0,0,,Nonoyama!
+Dialogue: 50,0:03:11.88,0:03:13.30,Default,Shota,0,0,0,,Nonoya...ma?
+Dialogue: 50,0:03:13.30,0:03:14.59,Default,Old Rui,0,0,0,,Shota-kun?
+Dialogue: 50,0:03:14.59,0:03:15.97,Default,Shota,0,0,0,,Hey.
+Dialogue: 50,0:03:16.80,0:03:17.97,Default,Old Rui,0,0,0,,What is it?
+Dialogue: 50,0:03:19.39,0:03:20.60,Default,Shota,0,0,0,,Um...
+Dialogue: 50,0:03:21.26,0:03:25.73,Default,Shota,0,0,0,,I have another game during summer break.\NWould you be down to come see it this time?
+Dialogue: 50,0:03:25.73,0:03:27.31,Default,Old Rui,0,0,0,,"This time"?
+Dialogue: 50,0:03:27.31,0:03:30.98,Default,Shota,0,0,0,,You couldn't come last time I asked, remember?
+Dialogue: 50,0:03:31.77,0:03:35.03,Default,Old Rui,0,0,0,,I'm sorry. I don't know what you're referring to.
+Dialogue: 50,0:03:36.82,0:03:38.36,Default,Shota,0,0,0,,You don't remember...?
+Dialogue: 50,0:03:39.53,0:03:40.66,Default,Shota,0,0,0,,Nonoyama?
+Dialogue: 50,0:03:41.16,0:03:42.87,Default,Shota,0,0,0,,Are you feeling sick?
+Dialogue: 50,0:03:43.20,0:03:45.16,Default,Shota,0,0,0,,You're not like yourself.
+Dialogue: 50,0:03:46.62,0:03:49.08,Default,Old Rui,0,0,0,,This is how I always am.
+Dialogue: 50,0:03:49.54,0:03:52.00,Default,Old Rui,0,0,0,,Why do people keep asking me that?
+Dialogue: 50,0:03:52.00,0:03:56.09,Default,Shota,0,0,0,,Because you seemed a lot happier lately.
+Dialogue: 50,0:03:57.80,0:03:59.05,Default,Old Rui,0,0,0,,I'm leaving.
+Dialogue: 50,0:04:06.85,0:04:08.69,Default,Old Rui,0,0,0,,Am I acting weird?
+Dialogue: 50,0:04:10.56,0:04:12.11,Default,Old Rui,0,0,0,,I don't get it.
+Dialogue: 50,0:04:12.65,0:04:16.28,Default,Iroha,0,0,0,,Aww, Lulu-chan still hasn't come back.
+Dialogue: 50,0:04:16.28,0:04:20.74,Default,Hayato,0,0,0,,She'll be back. Magic's not real, anyways.
+Dialogue: 50,0:04:20.74,0:04:23.16,Default,Iroha,0,0,0,,But she disappeared out of nowhere!
+Dialogue: 50,0:04:23.16,0:04:24.29,Default,Hayato,0,0,0,,I guess.
+Dialogue: 50,0:04:24.29,0:04:26.08,Default,Classmate,0,0,0,,It's probably just a trick.
+Dialogue: 50,0:04:26.08,0:04:28.41,Default,Classmate,0,0,0,,Don't you think, Fuu-chan?
+Dialogue: 50,0:04:28.41,0:04:29.08,Default,Fuu,0,0,0,,Huh?
+Dialogue: 50,0:04:30.58,0:04:32.42,Default,Fuu,0,0,0,,I hope so, yeah.
+Dialogue: 50,0:04:32.42,0:04:36.76,Default,Iroha,0,0,0,,Fuu-chan, aren't you sad you won't get to see Lulu-chan?
+Dialogue: 50,0:04:36.76,0:04:39.72,Default,Fuu,0,0,0,,I mean, she's at home...
+Dialogue: 50,0:04:39.72,0:04:40.34,Default,Iroha,0,0,0,,At home?!
+Dialogue: 50,0:04:40.34,0:04:42.60,Default,Fuu,0,0,0,,Huh? Ho-ho, no-no!
+Dialogue: 50,0:04:42.60,0:04:44.56,Default,Fuu,0,0,0,,Of course I'm sad!
+Dialogue: 50,0:04:44.56,0:04:48.52,Default,Iroha,0,0,0,,Yeah. Without her, there's this\Nbig gaping hole in my heart.
+Dialogue: 50,0:04:48.52,0:04:49.35,Default,Classmate,0,0,0,,Same.
+Dialogue: 50,0:04:49.35,0:04:51.35,Default,Hayato,0,0,0,,But magic can't be real.
+Dialogue: 50,0:04:53.48,0:04:55.73,Default,Fuu,0,0,0,,That was a close one...
+Dialogue: 50,0:04:55.73,0:04:56.53,Default,Shota,0,0,0,,Fuu.
+Dialogue: 50,0:04:58.11,0:04:59.28,Default,Fuu,0,0,0,,Sho-chan!
+Dialogue: 50,0:05:00.86,0:05:02.16,Default,Shota,0,0,0,,Can we talk?
+Dialogue: 50,0:05:03.78,0:05:06.41,Default,Fuu,0,0,0,,This is rare. No club today?
+Dialogue: 50,0:05:07.08,0:05:08.00,Default,Shota,0,0,0,,I skipped.
+Dialogue: 50,0:05:08.00,0:05:08.83,Default,Fuu,0,0,0,,You what?!
+Dialogue: 50,0:05:09.12,0:05:11.46,Default,Fuu,0,0,0,,Your teacher's gonna be mad!
+Dialogue: 50,0:05:11.46,0:05:12.42,Default,Shota,0,0,0,,Hey.
+Dialogue: 50,0:05:13.17,0:05:14.67,Default,Shota,0,0,0,,Did something happen to Rui?
+Dialogue: 50,0:05:14.67,0:05:18.59,Default,Fuu,0,0,0,,Big sis? Wh-Why do you ask?
+Dialogue: 50,0:05:18.59,0:05:21.05,Default,Shota,0,0,0,,I met her at school today.
+Dialogue: 50,0:05:21.59,0:05:24.30,Default,Shota,0,0,0,,And she was acting all weird.
+Dialogue: 50,0:05:24.30,0:05:28.56,Default,Shota,0,0,0,,Her whole vibe has changed. She's kind of cold.
+Dialogue: 50,0:05:30.73,0:05:32.90,Default,Fuu,0,0,0,,She doesn't seem off to me.
+Dialogue: 50,0:05:33.44,0:05:37.48,Default,Shota,0,0,0,,She was just becoming a lot more\Noutgoing lately. I was happy for her.
+Dialogue: 50,0:05:38.19,0:05:41.70,Default,Shota,0,0,0,,But it feels like she reverted back to the old her.
+Dialogue: 50,0:05:44.78,0:05:45.91,Default,Shota,0,0,0,,Fuu?
+Dialogue: 50,0:05:45.91,0:05:48.62,Default,Fuu,0,0,0,,Big sis is still big sis.
+Dialogue: 50,0:05:48.62,0:05:52.62,Default,Shota,0,0,0,,Yeah. Just try to cheer her up, okay?
+Dialogue: 50,0:05:52.62,0:05:53.71,Default,Shota,0,0,0,,If you can.
+Dialogue: 50,0:05:54.96,0:05:56.46,Default,Fuu,0,0,0,,I get it already!
+Dialogue: 50,0:05:56.46,0:05:57.42,Default,Shota,0,0,0,,Hey!
+Dialogue: 50,0:06:01.42,0:06:02.72,Default,Uguisu,0,0,0,,Are you okay?
+Dialogue: 50,0:06:02.72,0:06:06.47,Default,Fuu,0,0,0,,I can't tell him the truth!
+Dialogue: 50,0:06:09.77,0:06:11.18,Default,Fuu,0,0,0,,I'm home.
+Dialogue: 50,0:06:15.73,0:06:17.15,Default,Fuu,0,0,0,,I'm home!
+Dialogue: 50,0:06:17.82,0:06:19.07,Default,Fuu,0,0,0,,Big sis?
+Dialogue: 50,0:06:19.98,0:06:21.65,Default,Azuki,0,0,0,,Welcome home!
+Dialogue: 50,0:06:21.65,0:06:23.95,Default,Fuu,0,0,0,,Hi, Azuki!
+Dialogue: 50,0:06:25.62,0:06:26.99,Default,Fuu,0,0,0,,Where's big sis?
+Dialogue: 50,0:06:26.99,0:06:27.95,Default,Azuki,0,0,0,,Not home yet.
+Dialogue: 50,0:06:27.95,0:06:29.24,Default,Uguisu,0,0,0,,She's not here.
+Dialogue: 50,0:06:29.24,0:06:30.58,Default,Fuu,0,0,0,,Good.
+Dialogue: 50,0:06:32.54,0:06:33.71,Default,Uguisu,0,0,0,,What's up?
+Dialogue: 50,0:06:33.71,0:06:34.79,Default,Fuu,0,0,0,,Litto!
+Dialogue: 50,0:06:38.42,0:06:40.46,Default,Fuu,0,0,0,,Lililula palilula,
+Dialogue: 50,0:06:42.17,0:06:44.30,Default,Fuu,0,0,0,,pam pam power!
+Dialogue: 50,0:07:01.53,0:07:03.24,Default,Fuu,0,0,0,,Okay!
+Dialogue: 50,0:07:06.41,0:07:07.62,Default,Fuu,0,0,0,,Big sis?
+Dialogue: 50,0:07:08.82,0:07:10.08,Default,Fuu,0,0,0,,I'm coming in.
+Dialogue: 50,0:07:19.46,0:07:21.92,Default,Fuu,0,0,0,,Lililula palilula,
+Dialogue: 50,0:07:22.92,0:07:25.38,Default,Fuu,0,0,0,,o mirror, again, if you will!
+Dialogue: 50,0:07:34.39,0:07:36.60,Default,Fuu,0,0,0,,Lulu-chan, I'm home!
+Dialogue: 50,0:07:37.14,0:07:39.19,Default,Rui,0,0,0,,Welcome home, Lilly-chan!
+Dialogue: 50,0:07:42.48,0:07:44.36,Default,Rui,0,0,0,,How was school?
+Dialogue: 50,0:07:46.20,0:07:48.11,Default,Fuu,0,0,0,,Same as always.
+Dialogue: 50,0:07:48.74,0:07:50.45,Default,Rui,0,0,0,,Is everyone doing well?
+Dialogue: 50,0:07:50.45,0:07:53.08,Default,Fuu,0,0,0,,Yeah, they're... okay, I guess.
+Dialogue: 50,0:07:53.08,0:07:55.62,Default,Rui,0,0,0,,Have you gone to the agency?
+Dialogue: 50,0:07:56.21,0:07:58.83,Default,Fuu,0,0,0,,Not lately. I'm going to go tomorrow.
+Dialogue: 50,0:07:59.92,0:08:02.46,Default,Rui,0,0,0,,I see. That's good to hear.
+Dialogue: 50,0:08:03.09,0:08:04.92,Default,Rui,0,0,0,,How are Azuki and Uguisu?
+Dialogue: 50,0:08:04.92,0:08:07.30,Default,Fuu,0,0,0,,They're both doing great.
+Dialogue: 50,0:08:07.30,0:08:09.30,Default,Uguisu,0,0,0,,Standing guard isn't easy, you know!
+Dialogue: 50,0:08:09.30,0:08:10.59,Default,Azuki,0,0,0,,You said it.
+Dialogue: 50,0:08:11.43,0:08:12.60,Default,Rui,0,0,0,,I'm glad.
+Dialogue: 50,0:08:14.18,0:08:17.35,Default,Fuu,0,0,0,,Oh yeah. I ran into Sho-chan earlier.
+Dialogue: 50,0:08:17.35,0:08:20.98,Default,Fuu,0,0,0,,He said he talked to big sis at school\Nand she gave him the cold shoulder!
+Dialogue: 50,0:08:20.98,0:08:21.98,Default,Rui,0,0,0,,Really?!
+Dialogue: 50,0:08:21.98,0:08:26.03,Default,Fuu,0,0,0,,He was trying to play it cool,\Nbut he was clearly bummed out about it.
+Dialogue: 50,0:08:26.90,0:08:28.07,Default,Rui,0,0,0,,That's silly.
+Dialogue: 50,0:08:28.82,0:08:31.16,Default,Fuu,0,0,0,,How are you? Have you eaten?
+Dialogue: 50,0:08:31.16,0:08:31.78,Default,Rui,0,0,0,,Yes.
+Dialogue: 50,0:08:32.12,0:08:33.58,Default,Fuu,0,0,0,,Are you bored?
+Dialogue: 50,0:08:33.58,0:08:34.58,Default,Rui,0,0,0,,I'm okay.
+Dialogue: 50,0:08:35.04,0:08:39.50,Default,Rui,0,0,0,,I might not be able to leave,\Nbut everyone's taking good care of me.
+Dialogue: 50,0:08:39.83,0:08:40.88,Default,Fuu,0,0,0,,Really?
+Dialogue: 50,0:08:40.88,0:08:41.79,Default,Rui,0,0,0,,Yes.
+Dialogue: 50,0:08:41.79,0:08:42.79,Default,Rui,0,0,0,,Oh, right!
+Dialogue: 50,0:08:46.34,0:08:47.47,Default,Rui,0,0,0,,Take a look.
+Dialogue: 50,0:08:50.80,0:08:54.26,Default,Rui,0,0,0,,It's like I'm on top of the sky from here.
+Dialogue: 50,0:08:54.72,0:08:55.68,Default,Fuu,0,0,0,,It's pretty.
+Dialogue: 50,0:08:57.35,0:08:59.69,Default,Rui,0,0,0,,And this is what my room looks like.
+Dialogue: 50,0:09:01.23,0:09:03.11,Default,Fuu,0,0,0,,What a strange room.
+Dialogue: 50,0:09:03.11,0:09:06.15,Default,Rui,0,0,0,,It's surprisingly cozy, though.
+Dialogue: 50,0:09:08.61,0:09:13.49,Default,Fuu,0,0,0,,I'm so sorry. If I hadn't spilled\Nthe secret of magic back then...
+Dialogue: 50,0:09:13.49,0:09:17.12,Default,Fuu,0,0,0,,you wouldn't have had to take my place...
+Dialogue: 50,0:09:19.46,0:09:22.83,Default,Rui,0,0,0,,It's okay now. Let's not talk about that anymore.
+Dialogue: 50,0:09:24.59,0:09:27.42,Default,Rui,0,0,0,,How about a change of topic?
+Dialogue: 50,0:09:27.42,0:09:28.21,Default,Fuu,0,0,0,,Okay...
+Dialogue: 50,0:09:28.96,0:09:31.30,Default,Rui,0,0,0,,Lilly-chan, that reminds me...
+Dialogue: 50,0:09:33.80,0:09:38.02,Default,Reporter,0,0,0,,Lulu-san, are you there? Please come out!
+Dialogue: 50,0:09:38.02,0:09:39.77,Default,Yasuo,0,0,0,,Yes, that's right.
+Dialogue: 50,0:09:39.77,0:09:42.77,Default,Yasuo,0,0,0,,She vanished into thin air in front of everyone.
+Dialogue: 50,0:09:42.77,0:09:45.31,Default,Yasuo,0,0,0,,We're trying to look for her ourselves, but...
+Dialogue: 50,0:09:45.31,0:09:48.65,Default,Yasuo,0,0,0,,Yes. We'd appreciate it.
+Dialogue: 50,0:09:52.15,0:09:55.24,Default,Yasuo,0,0,0,,Lulu, come back to us!
+Dialogue: 50,0:09:55.66,0:09:58.37,Default,Toko,0,0,0,,Sorry for summoning you all on short notice.
+Dialogue: 50,0:09:58.37,0:10:01.29,Default,Sena,0,0,0,,It's fine. I'll do whatever you need me to.
+Dialogue: 50,0:10:01.29,0:10:02.46,Default,Asahi,0,0,0,,Me too.
+Dialogue: 50,0:10:03.12,0:10:04.46,Default,Fuu,0,0,0,,Me too.
+Dialogue: 50,0:10:04.46,0:10:06.00,Default,Toko,0,0,0,,Thank you.
+Dialogue: 50,0:10:06.00,0:10:09.13,Default,Toko,0,0,0,,There's a lot of things we need to get cleaned up,
+Dialogue: 50,0:10:09.13,0:10:12.09,Default,Toko,0,0,0,,but first things first, the More: Once More concert.
+Dialogue: 50,0:10:12.09,0:10:13.68,Default,Asahi,0,0,0,,Our solo concert...
+Dialogue: 50,0:10:13.68,0:10:15.18,Default,Sena,0,0,0,,It's coming up, isn't it?
+Dialogue: 50,0:10:17.51,0:10:18.89,Default,Toko,0,0,0,,Let's cancel it.
+Dialogue: 50,0:10:19.60,0:10:20.68,Default,Asahi,0,0,0,,Cancel it?
+Dialogue: 50,0:10:23.19,0:10:24.85,Default,Sena,0,0,0,,Do you mean it?
+Dialogue: 50,0:10:26.19,0:10:27.36,Default,Toko,0,0,0,,I don't know.
+Dialogue: 50,0:10:27.77,0:10:28.57,Default,Sena,0,0,0,,Toko?
+Dialogue: 50,0:10:29.07,0:10:31.86,Default,Toko,0,0,0,,I mean, Lulu's not here!
+Dialogue: 50,0:10:32.28,0:10:35.70,Default,Toko,0,0,0,,We're not More: Once More without all five of us.
+Dialogue: 50,0:10:37.07,0:10:41.20,Default,Sena,0,0,0,,I get it, but it's already set in motion.
+Dialogue: 50,0:10:41.20,0:10:44.12,Default,Sena,0,0,0,,You know it's too late to stop it, don't you?
+Dialogue: 50,0:10:46.04,0:10:49.13,Default,Toko,0,0,0,,Of course I do. I was the one who planned it.
+Dialogue: 50,0:10:49.13,0:10:50.59,Default,Sena,0,0,0,,Then why?
+Dialogue: 50,0:10:51.30,0:10:52.30,Default,Toko,0,0,0,,It's just...
+Dialogue: 50,0:10:53.76,0:10:55.05,Default,Toko,0,0,0,,I can't sing.
+Dialogue: 50,0:10:56.26,0:10:57.68,Default,Sena,0,0,0,,This is pathetic.
+Dialogue: 50,0:10:58.18,0:11:01.39,Default,Sena,0,0,0,,How do you think our fans will act if you do this?
+Dialogue: 50,0:11:01.93,0:11:02.81,Default,Asahi,0,0,0,,Um...
+Dialogue: 50,0:11:03.56,0:11:07.40,Default,Asahi,0,0,0,,I think we should do the concert.
+Dialogue: 50,0:11:08.69,0:11:09.77,Default,Sena,0,0,0,,Asahi?
+Dialogue: 50,0:11:10.98,0:11:12.74,Default,Asahi,0,0,0,,If we cancel it now,
+Dialogue: 50,0:11:12.74,0:11:18.03,Default,Asahi,0,0,0,,the fans might think something happened\Nto the rest of us too.
+Dialogue: 50,0:11:18.03,0:11:20.08,Default,Toko,0,0,0,,What do you mean...
+Dialogue: 50,0:11:20.08,0:11:21.54,Default,Sena,0,0,0,,by something?
+Dialogue: 50,0:11:21.91,0:11:25.54,Default,Asahi,0,0,0,,Like magic made another of us disappear.
+Dialogue: 50,0:11:29.25,0:11:32.59,Default,Yasuo,0,0,0,,Toko, I'm going to a meeting with the broadcaster.
+Dialogue: 50,0:11:33.13,0:11:34.72,Default,Toko,0,0,0,,But the concert!
+Dialogue: 50,0:11:34.72,0:11:36.43,Default,Yasuo,0,0,0,,Reach out when you've decided.
+Dialogue: 50,0:11:41.81,0:11:43.89,Default,Sena,0,0,0,,Let's talk about this later.
+Dialogue: 50,0:11:43.89,0:11:44.73,Default,Toko,0,0,0,,Okay.
+Dialogue: 50,0:11:46.27,0:11:49.81,Default,Fuu,0,0,0,,But magic makes wonderful things happen.
+Dialogue: 50,0:11:57.95,0:11:59.20,Default,Mari,0,0,0,,Are you alright?
+Dialogue: 50,0:11:59.20,0:12:01.70,Default,Toko,0,0,0,,Not in the slightest.
+Dialogue: 50,0:12:01.70,0:12:04.75,Default,Mari,0,0,0,,That's understandable, in your situation.
+Dialogue: 50,0:12:04.75,0:12:08.21,Default,Toko,0,0,0,,Everything was going so well up until now.
+Dialogue: 50,0:12:08.21,0:12:12.71,Default,Toko,0,0,0,,I met Lilly and Lulu, went through a bunch with them,
+Dialogue: 50,0:12:12.71,0:12:14.96,Default,Toko,0,0,0,,and then Asahi joined.
+Dialogue: 50,0:12:14.96,0:12:17.68,Default,Mari,0,0,0,,You had a great momentum going.
+Dialogue: 50,0:12:18.09,0:12:22.26,Default,Toko,0,0,0,,We were moving along so fast,\Nand then everything just stopped.
+Dialogue: 50,0:12:23.68,0:12:25.22,Default,Mari,0,0,0,,Do you want a refill?
+Dialogue: 50,0:12:25.22,0:12:26.23,Default,Toko,0,0,0,,No thanks.
+Dialogue: 50,0:12:27.10,0:12:33.11,Default,Toko,0,0,0,,It was such a thrill for me,\Ndoing this with friends I loved.
+Dialogue: 50,0:12:35.86,0:12:37.32,Default,Toko,0,0,0,,I guess I'd better keep going.
+Dialogue: 50,0:12:40.57,0:12:41.74,Default,Toko,0,0,0,,I gotta get back!
+Dialogue: 50,0:12:42.78,0:12:45.45,Default,Toko,0,0,0,,Thank you for the drink. I'll leave the money here.
+Dialogue: 50,0:12:45.83,0:12:47.45,Default,Toko,0,0,0,,Hi, this is Toko.
+Dialogue: 50,0:12:47.45,0:12:49.67,Default,Toko,0,0,0,,Yeah, I'm on my way back.
+Dialogue: 50,0:12:49.67,0:12:53.21,Default,Toko,0,0,0,,How was the meeting?\NAll's good here. I'm in.
+Dialogue: 50,0:12:53.79,0:12:54.96,Default,Mari,0,0,0,,Good luck.
+Dialogue: 50,0:12:57.46,0:13:00.47,Default,Meeter,0,0,0,,Things have turned pretty sour here, haven't they?
+Dialogue: 50,0:13:00.88,0:13:04.56,Default,Mari,0,0,0,,You know, you were the one who granted\Nthem magic in the first place.
+Dialogue: 50,0:13:05.31,0:13:09.52,Default,Meeter,0,0,0,,All I wanted was to see their strong feelings.
+Dialogue: 50,0:13:10.19,0:13:13.02,Default,Meeter,0,0,0,,I told them not to break that rule!
+Dialogue: 50,0:13:13.02,0:13:16.15,Default,Mari,0,0,0,,Glad to know. Here's your water.
+Dialogue: 50,0:13:16.78,0:13:20.86,Default,Meeter,0,0,0,,Though I can still sense strong feelings\Nin the two of them!
+Dialogue: 50,0:13:20.86,0:13:22.41,Default,Meeter,0,0,0,,I wouldn't worry.
+Dialogue: 50,0:13:28.00,0:13:30.33,Default,Creature 5,0,0,0,,There she is! It's Lulu!
+Dialogue: 50,0:13:30.33,0:13:31.96,Default,Creature 6,0,0,0,,Oh my goodness, it really is her!
+Dialogue: 50,0:13:32.71,0:13:33.79,Default,Rui,0,0,0,,Um...
+Dialogue: 50,0:13:34.13,0:13:36.50,Default,Creature 7,0,0,0,,We're big fans of yours!
+Dialogue: 50,0:13:36.50,0:13:40.22,Default,Creature 7,0,0,0,,It's so awesome that you're the songstress!
+Dialogue: 50,0:13:40.76,0:13:42.47,Default,Rui,0,0,0,,Thank you very much.
+Dialogue: 50,0:13:43.05,0:13:47.97,Default,Creature 6,0,0,0,,But it stinks we'll never get\Nto see LuluttoLilly perform again.
+Dialogue: 50,0:13:47.97,0:13:49.52,Default,Creature 5,0,0,0,,Yeah...
+Dialogue: 50,0:13:50.31,0:13:51.77,Default,Guard,0,0,0,,You must leave.
+Dialogue: 50,0:13:51.77,0:13:52.77,Default,Creatures,0,0,0,,Okay.
+Dialogue: 50,0:13:52.77,0:13:55.44,Default,Creature 7,0,0,0,,Lulu, we're cheering for you!
+Dialogue: 50,0:13:55.44,0:13:57.07,Default,Guard,0,0,0,,I'll handle any gifts.
+Dialogue: 50,0:13:57.07,0:14:00.11,Default,Creatures,0,0,0,,Go, go, Lulu!
+Dialogue: 50,0:14:01.74,0:14:03.16,Default,Rui,0,0,0,,Right...
+Dialogue: 50,0:14:03.16,0:14:05.41,Default,Rui,0,0,0,,I'll never sing with them again.
+Dialogue: 50,0:14:08.54,0:14:11.29,Default,Rui,0,0,0,,This is for the best.
+Dialogue: 50,0:14:26.51,0:14:29.85,Default,Mom,0,0,0,,It's my new anmitsu! Give it a taste!
+Dialogue: 50,0:14:29.85,0:14:31.89,Default,Old Rui,0,0,0,,I'm full.
+Dialogue: 50,0:14:31.89,0:14:34.48,Default,Mom,0,0,0,,Just try a little! I'm proud of this one.
+Dialogue: 50,0:14:34.48,0:14:35.73,Default,Mom,0,0,0,,It's very good!
+Dialogue: 50,0:14:35.73,0:14:38.27,Default,Dad,0,0,0,,Rui, you don't have to if you're not up for it.
+Dialogue: 50,0:14:38.94,0:14:39.73,Default,Old Rui,0,0,0,,That again...
+Dialogue: 50,0:14:40.94,0:14:43.24,Default,Dad,0,0,0,,I'm surprised you'd pass on something sweet!
+Dialogue: 50,0:14:43.24,0:14:45.86,Default,Dad,0,0,0,,Are you sure you're not feeling sick?
+Dialogue: 50,0:14:46.37,0:14:48.03,Default,Old Rui,0,0,0,,I'm just fine.
+Dialogue: 50,0:14:48.03,0:14:49.45,Default,Old Rui,0,0,0,,Thank you for the food.
+Dialogue: 50,0:14:53.12,0:14:54.62,Default,Old Rui,0,0,0,,It's good!
+Dialogue: 50,0:14:54.96,0:14:56.63,Default,Mom,0,0,0,,Glad to hear.
+Dialogue: 50,0:14:56.63,0:14:59.29,Default,Mom,0,0,0,,Rui, did something happen lately?
+Dialogue: 50,0:15:00.05,0:15:01.46,Default,Old Rui,0,0,0,,Not in particular.
+Dialogue: 50,0:15:03.42,0:15:06.30,Default,Dad,0,0,0,,If something's bothering you,\Nyou can always tell us.
+Dialogue: 50,0:15:07.80,0:15:09.47,Default,Old Rui,0,0,0,,Nothing's bothering me.
+Dialogue: 50,0:15:09.47,0:15:11.56,Default,Dad/Mom,0,0,0,,– Are you sure?\N– She's going in on it though!
+Dialogue: 50,0:15:11.89,0:15:13.10,Default,Old Rui,0,0,0,,I'm still pretty full.
+Dialogue: 50,0:15:13.10,0:15:15.81,Default,Dad,0,0,0,,I don't think you should eat that much then!
+Dialogue: 50,0:15:16.19,0:15:17.40,Default,Old Rui,0,0,0,,{\an8}Dad...
+Dialogue: 50,0:15:17.94,0:15:19.86,Default,Mom,0,0,0,,{\an8}She'll be alright.
+Dialogue: 50,0:15:17.40,0:15:18.31,Default,Fuu,0,0,0,,Now's my chance!
+Dialogue: 50,0:15:24.45,0:15:27.87,Default,Fuu,0,0,0,,Lililula palilula, pam pam power!
+Dialogue: 50,0:15:28.87,0:15:30.99,Default,Azuki,0,0,0,,But everyone's home!
+Dialogue: 50,0:15:32.79,0:15:35.71,Default,Fuu,0,0,0,,Uguisu, Azuki, keep watch!
+Dialogue: 50,0:15:35.71,0:15:37.04,Default,Azuki,0,0,0,,We're on it!
+Dialogue: 50,0:15:37.04,0:15:38.50,Default,Uguisu,0,0,0,,Seriously...
+Dialogue: 50,0:15:38.50,0:15:40.29,Default,Azuki,0,0,0,,Let's keep a close eye out!
+Dialogue: 50,0:15:40.29,0:15:41.84,Default,Uguisu,0,0,0,,I'm so sleepy...
+Dialogue: 50,0:15:50.93,0:15:53.35,Default,Rui,0,0,0,,Lilly-chan! Is now a good time?
+Dialogue: 50,0:15:53.35,0:15:57.35,Default,Fuu,0,0,0,,Yeah. I really wanted to see you!
+Dialogue: 50,0:15:59.77,0:16:01.86,Default,Rui,0,0,0,,What did you do today?
+Dialogue: 50,0:16:03.19,0:16:07.24,Default,Fuu,0,0,0,,I went to school, then had a meeting at the agency!
+Dialogue: 50,0:16:07.24,0:16:10.24,Default,Rui,0,0,0,,I see! How is everyone?
+Dialogue: 50,0:16:11.41,0:16:13.79,Default,Fuu,0,0,0,,Well, they're the same as always.
+Dialogue: 50,0:16:14.50,0:16:15.79,Default,Fuu,0,0,0,,They're getting by.
+Dialogue: 50,0:16:17.41,0:16:18.54,Default,Rui,0,0,0,,I see.
+Dialogue: 50,0:16:18.54,0:16:23.00,Default,Rui,0,0,0,,Right! Some fans came by earlier!
+Dialogue: 50,0:16:23.00,0:16:26.47,Default,Rui,0,0,0,,Apparently we have fans in Felix Star too!
+Dialogue: 50,0:16:26.47,0:16:29.43,Default,Fuu,0,0,0,,Yeah, I had a run-in with them before.
+Dialogue: 50,0:16:29.43,0:16:30.84,Default,Rui,0,0,0,,Really?
+Dialogue: 50,0:16:31.39,0:16:36.73,Default,Rui,0,0,0,,And they said they were looking forward\Nto seeing me sing in the Festival of Magic.
+Dialogue: 50,0:16:37.35,0:16:39.23,Default,Fuu,0,0,0,,The Festival of Magic?
+Dialogue: 50,0:16:39.98,0:16:42.69,Default,Rui,0,0,0,,It's a festival in this world, apparently.
+Dialogue: 50,0:16:42.69,0:16:46.74,Default,Rui,0,0,0,,There's a magical ceremony,\Nand I was asked to sing for it.
+Dialogue: 50,0:16:47.49,0:16:49.07,Default,Fuu,0,0,0,,A ceremony...?
+Dialogue: 50,0:16:49.07,0:16:49.99,Default,Rui,0,0,0,,Yes.
+Dialogue: 50,0:16:50.36,0:16:54.20,Default,Rui,0,0,0,,It's an important job, and everyone's cheering me on.
+Dialogue: 50,0:16:54.20,0:16:56.25,Default,Rui,0,0,0,,I'm the songstress!
+Dialogue: 50,0:16:56.70,0:16:57.83,Default,Fuu,0,0,0,,I see...
+Dialogue: 50,0:17:01.88,0:17:04.71,Default,Rui,0,0,0,,Let me introduce you!\NThis is my friend, a little Shiromofu!
+Dialogue: 50,0:17:06.17,0:17:07.97,Default,Rui,0,0,0,,They're{It's} cute and tiny!
+Dialogue: 50,0:17:08.30,0:17:09.84,Default,Fuu,0,0,0,,So cute!
+Dialogue: 50,0:17:10.97,0:17:14.68,Default,Rui,0,0,0,,I'm far away from home, but I'm not all alone.
+Dialogue: 50,0:17:15.81,0:17:19.85,Default,Rui,0,0,0,,So you don't have to worry about me.
+Dialogue: 50,0:17:20.52,0:17:22.73,Default,Fuu,0,0,0,,Lulu-chan, I...
+Dialogue: 50,0:17:28.61,0:17:33.37,Default,Rui,0,0,0,,When I'm sad, I look back on fun memories.
+Dialogue: 50,0:17:34.37,0:17:36.12,Default,Fuu,0,0,0,,Fun memories?
+Dialogue: 50,0:17:36.12,0:17:39.50,Default,Rui,0,0,0,,Yes. Like last summer...
+Dialogue: 50,0:17:44.63,0:17:46.88,Default,Rui,0,0,0,,We all went to that training camp.
+Dialogue: 50,0:17:46.88,0:17:48.59,Default,Rui,0,0,0,,It was so much fun!
+Dialogue: 50,0:17:48.59,0:17:51.13,Default,Fuu,0,0,0,,Yeah, it was a blast!
+Dialogue: 50,0:17:51.13,0:17:55.30,Default,Fuu,0,0,0,,But then it turned awful, when those ghosts appeared!
+Dialogue: 50,0:17:57.81,0:17:59.81,Default,Fuu,0,0,0,,That was so scary.
+Dialogue: 50,0:17:59.81,0:18:02.06,Default,Fuu,0,0,0,,I remember that one time!
+Dialogue: 50,0:18:03.48,0:18:04.60,Default,Rui,0,0,0,,Isn't this...?
+Dialogue: 50,0:18:04.60,0:18:06.73,Default,Fuu,0,0,0,,It's when we first met!
+Dialogue: 50,0:18:10.28,0:18:12.03,Default,Rui,0,0,0,,That takes me back.
+Dialogue: 50,0:18:12.03,0:18:16.16,Default,Rui,0,0,0,,It wasn't that long ago, but it feels so nostalgic.
+Dialogue: 50,0:18:16.16,0:18:20.91,Default,Fuu,0,0,0,,Seriously, you were so tense with me. What a wreck!
+Dialogue: 50,0:18:21.41,0:18:23.96,Default,Rui,0,0,0,,I held you in high regard at the time!
+Dialogue: 50,0:18:23.96,0:18:26.38,Default,Fuu,0,0,0,,Huh? At the time?
+Dialogue: 50,0:18:26.38,0:18:27.71,Default,Fuu,0,0,0,,What about now?
+Dialogue: 50,0:18:27.71,0:18:32.97,Default,Rui,0,0,0,,I mean, I looked up to you,\Nbut then you pulled that prank on me.
+Dialogue: 50,0:18:34.47,0:18:35.51,Default,Rui,0,0,0,,Goodness.
+Dialogue: 50,0:18:37.22,0:18:39.39,Default,Rui,0,0,0,,That was really spicy, you know that?
+Dialogue: 50,0:18:40.85,0:18:45.52,Default,Fuu,0,0,0,,Sorry, sorry! I didn't think I'd fool you so easily.
+Dialogue: 50,0:18:59.70,0:19:01.29,Default,Rui,0,0,0,,What's wrong?
+Dialogue: 50,0:19:01.29,0:19:03.75,Default,Fuu,0,0,0,,Huh? I don't know.
+Dialogue: 50,0:19:03.75,0:19:05.96,Default,Fuu,0,0,0,,I was having so much fun.
+Dialogue: 50,0:19:06.71,0:19:10.80,Default,Fuu,0,0,0,,I guess... because I {\i1}had{\i0} so much fun.
+Dialogue: 50,0:19:11.25,0:19:12.46,Default,Rui,0,0,0,,Lilly-chan...
+Dialogue: 50,0:19:27.81,0:19:29.06,Default,Rui,0,0,0,,You know...
+Dialogue: 50,0:19:29.69,0:19:33.28,Default,Rui,0,0,0,,I think all I really wanted was to become you.
+Dialogue: 50,0:19:34.28,0:19:35.45,Default,Fuu,0,0,0,,Me?
+Dialogue: 50,0:19:36.66,0:19:37.82,Default,Rui,0,0,0,,Yes.
+Dialogue: 50,0:19:37.82,0:19:43.16,Default,Rui,0,0,0,,I looked up to you, and wanted to be\Njust like you. That's what got me going.
+Dialogue: 50,0:19:45.04,0:19:46.21,Default,Rui,0,0,0,,So...
+Dialogue: 50,0:19:47.04,0:19:49.46,Default,Rui,0,0,0,,I feel the reason I'm here now
+Dialogue: 50,0:19:49.46,0:19:53.59,Default,Rui,0,0,0,,is as punishment for wanting\Nto take someone else's place.
+Dialogue: 50,0:19:56.47,0:20:01.47,Default,Fuu,0,0,0,,That's messed up! All you did was try to save me!
+Dialogue: 50,0:20:02.22,0:20:05.18,Default,Rui,0,0,0,,I don't blame you for this, Lilly-chan.
+Dialogue: 50,0:20:06.10,0:20:08.06,Default,Rui,0,0,0,,So please don't look like that.
+Dialogue: 50,0:20:10.36,0:20:12.65,Default,Rui,0,0,0,,Go on, smile.
+Dialogue: 50,0:20:26.16,0:20:28.04,Default,Azuki,0,0,0,,Rui's coming back!
+Dialogue: 50,0:20:32.04,0:20:33.55,Default,Uguisu,0,0,0,,Lilly-chan, go!
+Dialogue: 50,0:20:34.50,0:20:37.88,Default,Fuu,0,0,0,,But I want to keep talking to you!
+Dialogue: 50,0:20:37.88,0:20:39.89,Default,Fuu,0,0,0,,At this rate, everybody...
+Dialogue: 50,0:20:40.89,0:20:42.51,Default,Rui,0,0,0,,I'm sure we'll meet again.
+Dialogue: 50,0:20:47.18,0:20:49.77,Default,Rui,0,0,0,,Be nice to the Rui there.
+Dialogue: 50,0:20:52.27,0:20:53.32,Default,Rui,0,0,0,,And take care, Fuu.
+Dialogue: 50,0:21:04.83,0:21:06.54,Default,Old Rui,0,0,0,,Do you want attention?
+Dialogue: 50,0:21:12.38,0:21:14.34,Default,Old Rui,0,0,0,,Fuu, what are you doing?
+Dialogue: 50,0:21:14.71,0:21:17.59,Default,Fuu,0,0,0,,U-Umm, oh, there you are, big sis!
+Dialogue: 50,0:21:17.59,0:21:20.22,Default,Fuu,0,0,0,,You weren't in your room, so I was looking for you.
+Dialogue: 50,0:21:20.63,0:21:22.34,Default,Old Rui,0,0,0,,Do you need something?
+Dialogue: 50,0:21:22.34,0:21:24.22,Default,Fuu,0,0,0,,Yeah! Uh...
+Dialogue: 50,0:21:24.76,0:21:27.22,Default,Fuu,0,0,0,,There's something I wanted to tell you.
+Dialogue: 50,0:21:28.10,0:21:29.48,Default,Old Rui,0,0,0,,What is it?
+Dialogue: 50,0:21:29.48,0:21:35.11,Default,Fuu,0,0,0,,You see, the reason I started singing\Nwas because I loved watching you sing.
+Dialogue: 50,0:21:38.36,0:21:40.49,Default,Old Rui,0,0,0,,I don't sing.
+Dialogue: 50,0:21:43.11,0:21:45.70,Default,Old Rui,0,0,0,,Mom wants you to take a bath, Fuu.
+Dialogue: 50,0:21:47.79,0:21:49.20,Default,Fuu,0,0,0,,Big sis...
+Dialogue: 50,0:21:56.13,0:21:58.30,Default,Mom,0,0,0,,Fuu, go take your bath!
+Dialogue: 50,0:22:00.01,0:22:02.59,Default,Fuu,0,0,0,,Is this fine?
+Dialogue: 50,0:22:02.59,0:22:03.64,Default,Uguisu,0,0,0,,Huh?
+Dialogue: 50,0:22:04.34,0:22:07.64,Default,Fuu,0,0,0,,Lulu-chan told me everything was okay.
+Dialogue: 50,0:22:08.18,0:22:10.73,Default,Fuu,0,0,0,,But big sis...
+Dialogue: 50,0:22:13.60,0:22:16.82,Default,Fuu,0,0,0,,Are things really fine like this?
+Comment: 0,0:02:25.00,0:02:30.00,Signs,,0,0,0,,Across the Mirror
+Dialogue: 0,0:02:25.00,0:02:30.00,Signs,,0,0,0,,{\fnCC EmpireStateGothic\fscx200\pos(960,628)\blur0.5}Across the Mirror
+Comment: 0,0:09:46.52,0:09:49.49,Signs,,0,0,0,,On Call -> Call Ended
+Dialogue: 0,0:09:46.52,0:09:48.82,Signs,,0,0,0,,{\fnArial Narrow\an4\fs32\c&H7B7062&\blur1\pos(963.8,151.8)}On Call
+Dialogue: 0,0:09:48.82,0:09:49.49,Signs,,0,0,0,,{\fnArial Narrow\an4\fs32\c&H7B7062&\blur1\pos(963.8,151.8)}Call Ended
+Comment: 0,0:11:49.81,0:11:51.82,Signs,,0,0,0,,Closed Temporarily - Dubdub
+Dialogue: 0,0:11:49.81,0:11:51.82,Signs,,0,0,0,,{=0}{\fnDK Bupkis\c&H443B3B&\fax-0.004737\fscx60.78\fscy58.07\frz-6.7518\frx0.3997\fry0.4068\org(1428.54,662.92)\pos(1428.65,662.92)\blur0.9}Temporarily closed
+Dialogue: 0,0:11:49.81,0:11:51.82,Signs,,0,0,0,,{=1}{\fnDK Bupkis\c&H6A6769&\fax-0.005456\fscx42.82\fscy42.92\frz-6.9654\frx0.4018\fry0.4079\org(1284.65,457.25)\pos(1284.75,457.25)\blur0.9}-Dubdub
+Comment: 0,0:12:39.74,0:12:42.24,Signs,,0,0,0,,President
+Dialogue: 1,0:12:39.74,0:12:42.24,Signs,,0,0,0,,{=2}{\fnNunito\b1\fax0.052730\fscx90.94\fscy96.17\frz15.7011\frx6.7213\fry2.3174\org(917.69,455.14)\pos(915.77,455.14)\blur1}President
+Dialogue: 0,0:12:39.74,0:12:42.24,Signs,,0,0,0,,{=3}{\fnNunito\b1\blur1\c&HE1F77F&\fax0.053170\fscx90.88\fscy96.05\frz15.6749\frx6.7256\fry2.3188\org(917.03,453.22)\pos(915.1,453.22)}President
+Dialogue: 0,0:12:39.74,0:12:42.24,Signs,,0,0,0,,{=4}{\fnNunito\b1\blur1\c&HC987D9&\fax0.052460\fscx90.97\fscy96.25\frz15.7171\frx6.7187\fry2.3164\org(918.09,456.31)\pos(916.18,456.31)}President
+Comment: 0,0:23:53.04,0:23:58.04,Signs,,0,0,0,,You'll Be Late?! You Should Go!
+Dialogue: 0,0:23:53.04,0:23:58.04,Signs,,0,0,0,,{\fnCC EmpireStateGothic\fscx200\pos(960,628)\blur0.5\c&HC4545F&}You'll Be Late?! Go On Now!
+Comment: 0,0:02:11.61,0:02:11.61,Title,,0,0,0,,Title Logo
+Dialogue: 1,0:02:11.61,0:02:18.70,Signs,,0,0,0,,{\fnBranding SF Bold\fs70\fscx89\fscy89\b1\c&HD278A9&\blur10\fade(2000,0)\t(20,3750,\blur0.8)\move(720.33,795,680,826,20,7069)\t(20,7069,\fscx100\fscy100)}Magical Sisters {\c&H9F6BF4&}LuluttoLilly
+Comment: 0,0:00:54.03,0:00:54.07,OP,,0,0,0,sync,sync
+Dialogue: 1,0:00:54.45,0:00:56.95,OP,,0,0,0,,{\fad(150,150)\blur0.6}La-la-la-la, dam-da
+Dialogue: 1,0:00:56.95,0:00:59.25,OP,,0,0,0,,{\fad(150,150)\blur0.6}Di-di-ta-ta, di-di-ta
+Dialogue: 1,0:00:59.25,0:01:02.12,OP,,0,0,0,,{\fad(150,150)\blur0.6}La-la-la-la, dam-da
+Dialogue: 1,0:01:03.08,0:01:05.42,OP,,0,0,0,,{\fad(150,150)\blur0.6}Chant the spell slowly{ゆっくり唱えて}
+Dialogue: 1,0:01:06.09,0:01:08.09,OP,,0,0,0,,{\fad(150,150)\blur0.6}Wrap yourself in a secret{秘密まとうの}
+Dialogue: 1,0:01:08.09,0:01:10.13,OP,,0,0,0,,{\fad(150,150)\blur0.6}Logic overflowing around{あふれる論理}
+Dialogue: 1,0:01:11.01,0:01:12.88,OP,,0,0,0,,{\fad(150,150)\blur0.6}Let's blow it all away{蹴散らしてゆこう}
+Dialogue: 1,0:01:13.89,0:01:16.22,OP,,0,0,0,,{\fad(150,150)\blur0.6}My daily routine's getting boring{退屈な日常}
+Dialogue: 1,0:01:16.22,0:01:19.81,OP,,0,0,0,,{\fad(150,150)\blur0.6}But when I met you it started swingin'{キミと出会った瞬間Swingin'}
+Dialogue: 1,0:01:20.48,0:01:23.40,OP,,0,0,0,,{\fad(150,150)\blur0.6}The time began to fly{時が走り出すよ}
+Dialogue: 1,0:01:23.81,0:01:27.40,OP,,0,0,0,,{\fad(150,150)\blur0.6}Enjoying the nightlife, my heart racing{跳ねる心臓の夜遊び}
+Dialogue: 1,0:01:27.40,0:01:31.82,OP,,0,0,0,,{\fad(150,150)\blur0.6}There's no stopping this dream{この夢は止まれないよ}
+Dialogue: 1,0:01:31.82,0:01:34.49,OP,,0,0,0,,{\fad(150,150)\blur0.6}Hey, come over here{ねぇこっちにおいで}
+Dialogue: 1,0:01:34.49,0:01:37.03,OP,,0,0,0,,{\fad(150,150)\blur0.6}Swingin' magic
+Dialogue: 1,0:01:37.03,0:01:39.16,OP,,0,0,0,,{\fad(150,150)\blur0.6}Don't leave me{話さないで}
+Dialogue: 1,0:01:39.16,0:01:41.96,OP,,0,0,0,,{\fad(150,150)\blur0.6}Swingin' magic
+Dialogue: 1,0:01:42.58,0:01:44.88,OP,,0,0,0,,{\fad(150,150)\blur0.6}Just dance the way you feel{感じるままに踊れば}
+Dialogue: 1,0:01:44.88,0:01:46.79,OP,,0,0,0,,{\fad(150,150)\blur0.6}And the joy will only grow{ときめきもっと増えるよ}
+Dialogue: 1,0:01:46.79,0:01:49.76,OP,,0,0,0,,{\fad(150,150)\blur0.6}Oh, wow, oh, wow
+Dialogue: 1,0:01:49.76,0:01:51.97,OP,,0,0,0,,{\fad(150,150)\blur0.6}Swingin' magic
+Dialogue: 1,0:01:51.97,0:01:54.38,OP,,0,0,0,,{\fad(150,150)\blur0.6}Di-di-ta-ta-di-di-ta
+Dialogue: 1,0:01:54.38,0:01:56.93,OP,,0,0,0,,{\fad(150,150)\blur0.6}Di-di-ta-ta-di-di-ta
+Dialogue: 1,0:01:56.93,0:01:59.51,OP,,0,0,0,,{\fad(150,150)\blur0.6}Di-di-ta-ta-di-di-ta
+Dialogue: 1,0:01:59.51,0:02:01.73,OP,,0,0,0,,{\fad(150,150)\blur0.6}Swingin' magic
+Dialogue: 1,0:02:01.73,0:02:03.98,OP,,0,0,0,,{\fad(150,150)\blur0.6}Di-di-ta-ta-di-di-ta
+Dialogue: 1,0:02:03.98,0:02:06.35,OP,,0,0,0,,{\fad(150,150)\blur0.6}Di-di-ta-ta-di-di-ta
+Dialogue: 1,0:02:06.35,0:02:08.98,OP,,0,0,0,,{\fad(150,150)\blur0.6}Di-di-ta-ta-di-di-ta
+Dialogue: 1,0:02:08.98,0:02:11.65,OP,,0,0,0,,{\fad(150,150)\blur0.6}Swingin' magic
+Dialogue: 1,0:02:18.70,0:02:21.24,OP,,0,0,0,,{\fad(150,150)\blur0.6}Swingin' magic
+Dialogue: 0,0:00:54.45,0:00:56.95,OP,,0,0,0,,{\c&HE52FD3&\bord6\blur10\fad(150,150)}La-la-la-la, dam-da
+Dialogue: 0,0:00:56.95,0:00:59.25,OP,,0,0,0,,{\c&HE52FD3&\bord6\blur10\fad(150,150)}Di-di-ta-ta, di-di-ta
+Dialogue: 0,0:00:59.25,0:01:02.12,OP,,0,0,0,,{\c&HE52FD3&\bord6\blur10\fad(150,150)}La-la-la-la, dam-da
+Dialogue: 0,0:01:03.08,0:01:05.42,OP,,0,0,0,,{\c&HE52FD3&\bord6\blur10\fad(150,150)}Chant the spell slowly{ゆっくり唱えて}
+Dialogue: 0,0:01:06.09,0:01:08.09,OP,,0,0,0,,{\c&HE52FD3&\bord6\blur10\fad(150,150)}Wrap yourself in a secret{秘密まとうの}
+Dialogue: 0,0:01:08.09,0:01:10.13,OP,,0,0,0,,{\c&HE52FD3&\bord6\blur10\fad(150,150)}Logic overflowing around{あふれる論理}
+Dialogue: 0,0:01:11.01,0:01:12.88,OP,,0,0,0,,{\c&HE52FD3&\bord6\blur10\fad(150,150)}Let's blow it all away{蹴散らしてゆこう}
+Dialogue: 0,0:01:13.89,0:01:16.22,OP,,0,0,0,,{\c&HE52FD3&\bord6\blur10\fad(150,150)}My daily routine's getting boring{退屈な日常}
+Dialogue: 0,0:01:16.22,0:01:19.81,OP,,0,0,0,,{\c&HE52FD3&\bord6\blur10\fad(150,150)}But when I met you it started swingin'{キミと出会った瞬間Swingin'}
+Dialogue: 0,0:01:20.48,0:01:23.40,OP,,0,0,0,,{\c&HE52FD3&\bord6\blur10\fad(150,150)}The time began to fly{時が走り出すよ}
+Dialogue: 0,0:01:23.85,0:01:27.40,OP,,0,0,0,,{\c&HE52FD3&\bord6\blur10\fad(150,150)}Enjoying the nightlife, my heart racing{跳ねる心臓の夜遊び}
+Dialogue: 0,0:01:27.40,0:01:31.82,OP,,0,0,0,,{\c&HE52FD3&\bord6\blur10\fad(150,150)}There's no stopping this dream{この夢は止まれないよ}
+Dialogue: 0,0:01:31.82,0:01:34.49,OP,,0,0,0,,{\c&HE52FD3&\bord6\blur10\fad(150,150)}Hey, come over here{ねぇこっちにおいで}
+Dialogue: 0,0:01:34.53,0:01:37.03,OP,,0,0,0,,{\c&HE52FD3&\bord6\blur10\fad(150,150)}Swingin' magic
+Dialogue: 0,0:01:37.08,0:01:39.16,OP,,0,0,0,,{\c&HE52FD3&\bord6\blur10\fad(150,150)}Don't leave me{話さないで}
+Dialogue: 0,0:01:39.16,0:01:41.96,OP,,0,0,0,,{\c&HE52FD3&\bord6\blur10\fad(150,150)}Swingin' magic
+Dialogue: 0,0:01:42.58,0:01:44.88,OP,,0,0,0,,{\c&HE52FD3&\bord6\blur10\fad(150,150)}Just dance the way you feel{感じるままに踊れば}
+Dialogue: 0,0:01:44.88,0:01:46.79,OP,,0,0,0,,{\c&HE52FD3&\bord6\blur10\fad(150,150)}And the joy will only grow{ときめきもっと増えるよ}
+Dialogue: 0,0:01:46.79,0:01:49.76,OP,,0,0,0,,{\c&HE52FD3&\bord6\blur10\fad(150,150)}Oh, wow, oh, wow
+Dialogue: 0,0:01:49.76,0:01:51.97,OP,,0,0,0,,{\c&HE52FD3&\bord6\blur10\fad(150,150)}Swingin' magic
+Dialogue: 0,0:01:51.97,0:01:54.38,OP,,0,0,0,,{\c&HE52FD3&\bord6\blur10\fad(150,150)}Di-di-ta-ta-di-di-ta
+Dialogue: 0,0:01:54.38,0:01:56.93,OP,,0,0,0,,{\c&HE52FD3&\bord6\blur10\fad(150,150)}Di-di-ta-ta-di-di-ta
+Dialogue: 0,0:01:56.93,0:01:59.51,OP,,0,0,0,,{\c&HE52FD3&\bord6\blur10\fad(150,150)}Di-di-ta-ta-di-di-ta
+Dialogue: 0,0:01:59.51,0:02:01.73,OP,,0,0,0,,{\c&HE52FD3&\bord6\blur10\fad(150,150)}Swingin' magic
+Dialogue: 0,0:02:01.73,0:02:03.98,OP,,0,0,0,,{\c&HE52FD3&\bord6\blur10\fad(150,150)}Di-di-ta-ta-di-di-ta
+Dialogue: 0,0:02:03.98,0:02:06.35,OP,,0,0,0,,{\c&HE52FD3&\bord6\blur10\fad(150,150)}Di-di-ta-ta-di-di-ta
+Dialogue: 0,0:02:06.35,0:02:08.98,OP,,0,0,0,,{\c&HE52FD3&\bord6\blur10\fad(150,150)}Di-di-ta-ta-di-di-ta
+Dialogue: 0,0:02:08.98,0:02:11.65,OP,,0,0,0,,{\c&HE52FD3&\bord6\blur10\fad(150,150)}Swingin' magic
+Dialogue: 0,0:02:18.70,0:02:21.24,OP,,0,0,0,,{\c&HE52FD3&\bord6\blur10\fad(150,150)}Swingin' magic
+Comment: 0,0:22:23.03,0:22:23.11,ED,,0,0,0,sync,sync
+Dialogue: 2,0:22:24.70,0:22:28.95,ED,,0,0,0,,{\fad(150,150)\blur0.6}Et cetera cera...{エトセトラ　セラ}
+Dialogue: 2,0:22:26.62,0:22:30.66,ED,,0,0,0,,{\fad(150,150)\blur0.6\an8}(Et cetera ce...){(エトセトラ　セ)}
+Dialogue: 2,0:22:28.95,0:22:33.87,ED,,0,0,0,,{\fad(150,150)\blur0.6}Where do we start? (Do-re-mi-fa) We leave it up to God {どれから(ドレミファ)神様の言う(とおりじゃ)}
+Dialogue: 2,0:22:31.91,0:22:35.92,ED,,0,0,0,,{\fad(150,150)\blur0.6\an8}But that's boring{つまんないから}
+Dialogue: 2,0:22:33.87,0:22:36.88,ED,,0,0,0,,{\fad(150,150)\blur0.6}So if I decide for myself{自分で選んだら}
+Dialogue: 2,0:22:35.92,0:22:39.71,ED,,0,0,0,,{\fad(150,150)\blur0.6\an8}Start piling things on and it'll start to move{あれこれ　乗っけて　まわり出す}
+Dialogue: 2,0:22:53.43,0:23:01.02,ED,,0,0,0,,{\fad(150,150)\blur0.6}If I peer into the hearts of people passing by{すれちがう人　心を覗き込めたら}
+Dialogue: 2,0:23:01.02,0:23:04.32,ED,,0,0,0,,{\fad(150,150)\blur0.6}What are they dreaming of? They're sparkling and shining{どんな夢をみてる？キラキラ光って}
+Dialogue: 2,0:23:04.32,0:23:09.91,ED,,0,0,0,,{\fad(150,150)\blur0.6}Just like precious jewels {宝石みたいに　大切な}
+Dialogue: 2,0:23:08.41,0:23:15.58,ED,,0,0,0,,{\fad(150,150)\blur0.6\an8}If the fragments of dreams scattered around the world{世界中散らばる　夢のかけらたちをね}
+Dialogue: 2,0:23:14.04,0:23:15.58,ED,,0,0,0,,{\fad(150,150)\blur0.6}Could be lined up{せんぶ並べ}
+Dialogue: 2,0:23:15.58,0:23:22.13,ED,,0,0,0,,{\fad(150,150)\blur0.6}And granted on the count of three, it'd be amazing{せーの！でかなえたら　アメイジング}
+Dialogue: 2,0:23:22.17,0:23:24.59,ED,,0,0,0,,{\fad(150,150)\blur0.6}Dreams à la mode, for you{どりぃむアラモード For you}
+Dialogue: 2,0:23:24.92,0:23:29.64,ED,,0,0,0,,{\fad(150,150)\blur0.6}I'll make our planet into a great big dessert dish{この星はきっと大きめの　デザートディッシュ}
+Dialogue: 2,0:23:29.64,0:23:35.89,ED,,0,0,0,,{\fad(150,150)\blur0.6}Load it up with all your excitement, it's OK!{ときめきをありったけ　乗せてOK！なの！}
+Dialogue: 2,0:23:35.27,0:23:36.94,ED,,0,0,0,,{\fad(150,150)\blur0.6\an8}Yes it is!{なの！なの！}
+Dialogue: 2,0:23:36.52,0:23:39.27,ED,,0,0,0,,{\fad(150,150)\blur0.6}Dreams à la mode, for you{どりぃむアラモード For you}
+Dialogue: 2,0:23:39.27,0:23:43.48,ED,,0,0,0,,{\fad(150,150)\blur0.6}I'm sure there's colorful, sweet spells in store{カラフルでスイートな魔法　きっとあるはず}
+Dialogue: 2,0:23:43.48,0:23:46.99,ED,,0,0,0,,{\fad(150,150)\blur0.6}Try believing it, and tomorrow will be a good day{信じてみてって　あしたはGood day}
+Dialogue: 2,0:23:46.99,0:23:52.37,ED,,0,0,0,,{\fad(150,0)\blur0.6}La la la, now we're smiling together, see you in the future{ららら　笑い合って　また未来へ}
+Dialogue: 1,0:22:24.70,0:22:28.95,ED,,0,0,0,,{\fad(150,150)\blur0.6\c&HF18811&\bord3}Et cetera cera...{エトセトラ　セラ}
+Dialogue: 1,0:22:26.62,0:22:30.66,ED,,0,0,0,,{\fad(150,150)\blur0.6\c&HF18811&\bord3\an8}(Et cetera ce...){(エトセトラ　セ)}
+Dialogue: 1,0:22:28.95,0:22:33.87,ED,,0,0,0,,{\fad(150,150)\blur0.6\c&HF18811&\bord3}Where do we start? (Do-re-mi-fa) We leave it up to God {どれから(ドレミファ)神様の言う(とおりじゃ)}
+Dialogue: 1,0:22:31.91,0:22:35.92,ED,,0,0,0,,{\fad(150,150)\blur0.6\c&HF18811&\bord3\an8}But that's boring{つまんないから}
+Dialogue: 1,0:22:33.87,0:22:36.88,ED,,0,0,0,,{\fad(150,150)\blur0.6\c&HF18811&\bord3}So if I decide for myself{自分で選んだら}
+Dialogue: 1,0:22:35.92,0:22:39.71,ED,,0,0,0,,{\fad(150,150)\blur0.6\c&HF18811&\bord3\an8}Start piling things on and it'll start to move{あれこれ　乗っけて　まわり出す}
+Dialogue: 1,0:22:53.43,0:23:01.02,ED,,0,0,0,,{\fad(150,150)\blur0.6\c&HF18811&\bord3}If I peer into the hearts of people passing by{すれちがう人　心を覗き込めたら}
+Dialogue: 1,0:23:01.02,0:23:04.32,ED,,0,0,0,,{\fad(150,150)\blur0.6\c&HF18811&\bord3}What are they dreaming of? They're sparkling and shining{どんな夢をみてる？キラキラ光って}
+Dialogue: 1,0:23:04.32,0:23:09.91,ED,,0,0,0,,{\fad(150,150)\blur0.6\c&HF18811&\bord3}Just like precious jewels {宝石みたいに　大切な}
+Dialogue: 1,0:23:08.41,0:23:15.58,ED,,0,0,0,,{\fad(150,150)\blur0.6\c&HF18811&\bord3\an8}If the fragments of dreams scattered around the world{世界中散らばる　夢のかけらたちをね}
+Dialogue: 1,0:23:14.04,0:23:15.58,ED,,0,0,0,,{\fad(150,150)\blur0.6\c&HF18811&\bord3}Could be lined up{せんぶ並べ}
+Dialogue: 1,0:23:15.58,0:23:22.13,ED,,0,0,0,,{\fad(150,150)\blur0.6\c&HF18811&\bord3}And granted on the count of three, it'd be amazing{せーの！でかなえたら　アメイジング}
+Dialogue: 1,0:23:22.17,0:23:24.59,ED,,0,0,0,,{\fad(150,150)\blur0.6\c&HF18811&\bord3}Dreams à la mode, for you{どりぃむアラモード For you}
+Dialogue: 1,0:23:24.92,0:23:29.64,ED,,0,0,0,,{\fad(150,150)\blur0.6\c&HF18811&\bord3}I'll make our planet into a great big dessert dish{この星はきっと大きめの　デザートディッシュ}
+Dialogue: 1,0:23:29.64,0:23:35.89,ED,,0,0,0,,{\fad(150,150)\blur0.6\c&HF18811&\bord3}Load it up with all your excitement, it's OK!{ときめきをありったけ　乗せてOK！なの！}
+Dialogue: 1,0:23:35.27,0:23:36.94,ED,,0,0,0,,{\fad(150,150)\blur0.6\c&HF18811&\bord3\an8}Yes it is!{なの！なの！}
+Dialogue: 1,0:23:36.52,0:23:39.27,ED,,0,0,0,,{\fad(150,150)\blur0.6\c&HF18811&\bord3}Dreams à la mode, for you{どりぃむアラモード For you}
+Dialogue: 1,0:23:39.27,0:23:43.48,ED,,0,0,0,,{\fad(150,150)\blur0.6\c&HF18811&\bord3}I'm sure there's colorful, sweet spells in store{カラフルでスイートな魔法　きっとあるはず}
+Dialogue: 1,0:23:43.48,0:23:46.99,ED,,0,0,0,,{\fad(150,150)\blur0.6\c&HF18811&\bord3}Try believing it, and tomorrow will be a good day{信じてみてって　あしたはGood day}
+Dialogue: 1,0:23:46.99,0:23:52.37,ED,,0,0,0,,{\fad(150,0)\blur0.6\c&HF18811&\bord3}La la la, now we're smiling together, see you in the future{ららら　笑い合って　また未来へ}
+Dialogue: 0,0:22:24.70,0:22:28.95,ED,,0,0,0,,{\fad(150,150)\c&HFFFFFF&\bord4\blur5\3c&HFFFFFF&}Et cetera cera...{エトセトラ　セラ}
+Dialogue: 0,0:22:26.62,0:22:30.66,ED,,0,0,0,,{\fad(150,150)\c&HFFFFFF&\bord4\blur5\3c&HFFFFFF&\an8}(Et cetera ce...){(エトセトラ　セ)}
+Dialogue: 0,0:22:28.95,0:22:33.87,ED,,0,0,0,,{\fad(150,150)\c&HFFFFFF&\bord4\blur5\3c&HFFFFFF&}Where do we start? (Do-re-mi-fa) We leave it up to God {どれから(ドレミファ)神様の言う(とおりじゃ)}
+Dialogue: 0,0:22:31.91,0:22:35.92,ED,,0,0,0,,{\fad(150,150)\c&HFFFFFF&\bord4\blur5\3c&HFFFFFF&\an8}But that's boring{つまんないから}
+Dialogue: 0,0:22:33.87,0:22:36.88,ED,,0,0,0,,{\fad(150,150)\c&HFFFFFF&\bord4\blur5\3c&HFFFFFF&}So if I decide for myself{自分で選んだら}
+Dialogue: 0,0:22:35.92,0:22:39.71,ED,,0,0,0,,{\fad(150,150)\c&HFFFFFF&\bord4\blur5\3c&HFFFFFF&\an8}Start piling things on and it'll start to move{あれこれ　乗っけて　まわり出す}
+Dialogue: 0,0:22:53.43,0:23:01.02,ED,,0,0,0,,{\fad(150,150)\c&HFFFFFF&\bord4\blur5\3c&HFFFFFF&}If I peer into the hearts of people passing by{すれちがう人　心を覗き込めたら}
+Dialogue: 0,0:23:01.02,0:23:04.32,ED,,0,0,0,,{\fad(150,150)\c&HFFFFFF&\bord4\blur5\3c&HFFFFFF&}What are they dreaming of? They're sparkling and shining{どんな夢をみてる？キラキラ光って}
+Dialogue: 0,0:23:04.32,0:23:09.91,ED,,0,0,0,,{\fad(150,150)\c&HFFFFFF&\bord4\blur5\3c&HFFFFFF&}Just like precious jewels {宝石みたいに　大切な}
+Dialogue: 0,0:23:08.41,0:23:15.58,ED,,0,0,0,,{\fad(150,150)\c&HFFFFFF&\bord4\blur5\3c&HFFFFFF&\an8}If the fragments of dreams scattered around the world{世界中散らばる　夢のかけらたちをね}
+Dialogue: 0,0:23:14.04,0:23:15.58,ED,,0,0,0,,{\fad(150,150)\c&HFFFFFF&\bord4\blur5\3c&HFFFFFF&}Could be lined up{せんぶ並べ}
+Dialogue: 0,0:23:15.58,0:23:22.13,ED,,0,0,0,,{\fad(150,150)\c&HFFFFFF&\bord4\blur5\3c&HFFFFFF&}And granted on the count of three, it'd be amazing{せーの！でかなえたら　アメイジング}
+Dialogue: 0,0:23:22.17,0:23:24.59,ED,,0,0,0,,{\fad(150,150)\c&HFFFFFF&\bord4\blur5\3c&HFFFFFF&}Dreams à la mode, for you{どりぃむアラモード For you}
+Dialogue: 0,0:23:24.92,0:23:29.64,ED,,0,0,0,,{\fad(150,150)\c&HFFFFFF&\bord4\blur5\3c&HFFFFFF&}I'll make our planet into a great big dessert dish{この星はきっと大きめの　デザートディッシュ}
+Dialogue: 0,0:23:29.64,0:23:35.89,ED,,0,0,0,,{\fad(150,150)\c&HFFFFFF&\bord4\blur5\3c&HFFFFFF&}Load it up with all your excitement, it's OK!{ときめきをありったけ　乗せてOK！なの！}
+Dialogue: 0,0:23:35.27,0:23:36.94,ED,,0,0,0,,{\fad(150,150)\c&HFFFFFF&\bord4\blur5\3c&HFFFFFF&\an8}Yes it is!{なの！なの！}
+Dialogue: 0,0:23:36.52,0:23:39.27,ED,,0,0,0,,{\fad(150,150)\c&HFFFFFF&\bord4\blur5\3c&HFFFFFF&}Dreams à la mode, for you{どりぃむアラモード For you}
+Dialogue: 0,0:23:39.27,0:23:43.48,ED,,0,0,0,,{\fad(150,150)\c&HFFFFFF&\bord4\blur5\3c&HFFFFFF&}I'm sure there's colorful, sweet spells in store{カラフルでスイートな魔法　きっとあるはず}
+Dialogue: 0,0:23:43.48,0:23:46.99,ED,,0,0,0,,{\fad(150,150)\c&HFFFFFF&\bord4\blur5\3c&HFFFFFF&}Try believing it, and tomorrow will be a good day{信じてみてって　あしたはGood day}
+Dialogue: 0,0:23:46.99,0:23:52.37,ED,,0,0,0,,{\fad(150,0)\c&HFFFFFF&\bord4\blur5\3c&HFFFFFF&}La la la, now we're smiling together, see you in the future{ららら　笑い合って　また未来へ}
+
+[Aegisub Extradata]
+Data: 0,_aegi_perspective_ambient_plane,e1302.02;164.40#7C1790.54;226.96#7C1780.17;316.73#7C1290.42;254.90
+Data: 1,_aegi_perspective_ambient_plane,e1483.13;258.11#7C1633.04;277.10#7C1625.03;344.21#7C1474.84;325.40
+Data: 2,_aegi_perspective_ambient_plane,e739.54;352.19#7C995.25;289.46#7C1035.22;392.01#7C772.23;463.67
+Data: 3,_aegi_perspective_ambient_plane,e739.55;352.20#7C995.25;289.48#7C1035.22;392.01#7C772.23;463.67
+Data: 4,_aegi_perspective_ambient_plane,e739.55;352.21#7C995.25;289.49#7C1035.22;392.01#7C772.23;463.67
+
